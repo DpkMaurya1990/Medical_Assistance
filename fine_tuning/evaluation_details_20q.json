@@ -1,0 +1,366 @@
+{
+  "base_results": [
+    {
+      "index": 0,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 45-year-old-man presents to the physician with complaints of intermittent episodes of severe headaches and palpitations. During these episodes, he notices that he sweats profusely and becomes pale in complexion. He describes the episodes as coming and going within the past 2 months. His temperature is 99.3\u00b0F (37.4\u00b0C), blood pressure is 165/118 mmHg, pulse is 126/min, respirations are 18/min, and oxygen saturation is 90% on room air. Which of the following would be the first medication given to treat this patient\u2019s most likely diagnosis?? \n{'A': 'Phenoxybenzamine', 'B': 'Phentolamine', 'C': 'Pilocarpine', 'D': 'Prazosin', 'E': 'Propanolol'},",
+      "reference": "A: Phenoxybenzamine",
+      "prediction": "Based on the patient's symptoms of severe headaches, palpitations, sweating, and pallor, this presentation is suggestive of a pheochromocytoma, a tumor of the adrenal gland that produces and secretes excessive amounts of catecholamines. The first-line medication for the acute management of a hypertensive crisis due to a pheochromocytoma is an alpha-blocker to control the hypertension and prevent further catecholamine release.\n\nTherefore, the answer is",
+      "reference_option": "A",
+      "predicted_option": null,
+      "is_correct": false
+    },
+    {
+      "index": 1,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 40-year-old man comes to the physician for the evaluation of episodic headaches for 5 months. The headaches involve both temples and are 4/10 in intensity. The patient has been taking acetaminophen, but the headaches did not subside. He has also had visual disturbances, including double vision. He has no nausea, temperature intolerance, or weight changes. The patient does not smoke. He drinks 2\u20133 beers on weekends. He appears pale. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 75/min, and blood pressure 125/80 mm Hg. Ophthalmologic examination shows impaired peripheral vision bilaterally. An MRI scan of the head with contrast shows a 16 \u00d7 11 \u00d7 9 mm intrasellar mass. Further evaluation is most likely to show which of the following findings?? \n{'A': 'Galactorrhea', 'B': 'Coarse facial features', 'C': 'Diffuse goiter', 'D': 'Erectile dysfunction', 'E': 'Abdominal striae'},",
+      "reference": "D: Erectile dysfunction",
+      "prediction": "Based on the provided information, the most likely finding from further evaluation would be a pituitary tumor, specifically a sellar or parasellar mass. Therefore, the answer is:\n\nA: 'A pituitary tumor'\n\nExplanation:\nThe patient's symptoms of episodic headaches, visual disturbances, and impaired peripheral vision, along with the MRI findings of an intrasellar mass, are consistent with a pituitary tumor. The specific type of pituitary tumor cannot be determined based on the given",
+      "reference_option": "D",
+      "predicted_option": "A",
+      "is_correct": false
+    },
+    {
+      "index": 2,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 40-year-old woman comes to the physician because of a 2-week history of anal pain that occurs during defecation and lasts for several hours. She reports that she often strains during defecation and sees bright red blood on toilet paper after wiping. She typically has 3 bowel movements per week. Physical examination shows a longitudinal, perianal tear. This patient's symptoms are most likely caused by tissue injury in which of the following locations?? \n{'A': 'Posterior midline of the anal canal, distal to the pectinate line', 'B': 'Anterior midline of the anal canal, proximal to the pectinate line', 'C': 'Anterior midline of the anal canal, distal to the pectinate line', 'D': 'Posterior midline of the anal canal, proximal to the pectinate line', 'E': 'Lateral aspect of the anal canal, distal to the pectinate line'},",
+      "reference": "A: Posterior midline of the anal canal, distal to the pectinate line",
+      "prediction": "Based on the patient's symptoms of anal pain during defecation, bright red blood on toilet paper after wiping, and a longitudinal perianal tear, the most likely cause of her symptoms is an injury to the anterior midline of the anal canal, distal to the pectinate line (Option C). This area is known as the anal verge or the dentate line, and it is where the anal mucosa meets the anal skin. Injuries in this location can result in symptoms such as pain, bleeding, and straining during defecation. The",
+      "reference_option": "A",
+      "predicted_option": "C",
+      "is_correct": false
+    },
+    {
+      "index": 3,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 73-year-old woman is brought to the physician by her son because of a 2-month history of diarrhea and recurrent upper respiratory tract infections. Her son says that she frequently trips over the nightstand when she gets up to go to the bathroom at night. She is 173 cm (5 ft 8 in) tall and weighs 54 kg (120 lb); BMI is 18 kg/m2. Physical examination shows dry skin, multiple bruises on the shins, and triangular keratin plaques on the temporal half of the conjunctiva. A deficiency of which of the following is the most likely underlying cause of these findings?? \n{'A': 'Retinol', 'B': 'Zinc', 'C': 'Pantothenic acid', 'D': 'Riboflavin', 'E': 'Niacin'},",
+      "reference": "A: Retinol",
+      "prediction": "Based on the given symptoms and physical examination findings, the most likely underlying cause of the described symptoms in this 73-year-old woman is 'B' - Zinc deficiency.\n\nThe triangular keratin plaques on the temporal half of the conjunctiva, known as \"Koilonychia,\" are a characteristic finding in zinc deficiency. Additionally, diarrhea and recurrent upper respiratory tract infections can be associated with zinc deficiency. Zinc is an essential trace mineral that plays a crucial role in immune function,",
+      "reference_option": "A",
+      "predicted_option": "B",
+      "is_correct": false
+    },
+    {
+      "index": 4,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 35-year-old woman presents to a physician\u2019s office for a follow-up visit. She recently underwent a complete physical examination with routine laboratory tests. She also had a Pap smear and testing for sexually transmitted diseases. Since her divorce 2 years ago, she had sexual encounters with random men at bars or social events and frequently did not use any form of contraception during sexual intercourse. She was shown to be positive for the human immunodeficiency virus (HIV). Combination anti-retroviral treatment is initiated including zidovudine, didanosine, and efavirenz. One week later, she is rushed to the hospital where she is diagnosed with acute pancreatitis. Which of the following precautions will be required after pancreatitis resolves with treatment?? \n{'A': 'Frequent monitoring of CD4+ cell count', 'B': 'Add ritonavir to the HIV treatment regimen', 'C': 'Replace efavirenz with nevirapine', 'D': 'Check hemoglobin levels', 'E': 'Replace didanosine with lamivudine'},",
+      "reference": "E: Replace didanosine with lamivudine",
+      "prediction": "Based on the information provided, there is no clear indication that the patient's pancreatitis was caused by her HIV medication. Therefore, no specific precautions related to her HIV treatment are required after the pancreatitis resolves.\n\nHowever, it is important to note that HIV patients are at increased risk for pancreatitis due to various factors, including metabolic abnormalities, alcohol use, and certain medications. Therefore, it is recommended that HIV patients with a history of pancreatitis undergo regular monitoring for pancreatic function and avoid alcohol",
+      "reference_option": "E",
+      "predicted_option": null,
+      "is_correct": false
+    },
+    {
+      "index": 5,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 20-year-old woman comes to the physician for the evaluation of fatigue and low energy levels for 2 months. She has not had fever or weight changes. She has no history of serious illness except for an episode of infectious mononucleosis 4 weeks ago. Menses occur at regular 28-day intervals and last 5 days with moderate flow. Her last menstrual period was 3 weeks ago. Her mother has Hashimoto's thyroiditis. Vital signs are within normal limits. Examination shows pale conjunctivae, inflammation of the corners of the mouth, and brittle nails. The remainder of the examination shows no abnormalities. Laboratory studies show:\nHemoglobin 10.3 g/dL\nMean corpuscular volume 74 \u03bcm3\nPlatelet count 280,000/mm3\nLeukocyte count 6,000/mm3\nWhich of the following is the most appropriate initial step in management?\"? \n{'A': 'Iron studies', 'B': 'Vitamin B12 levels', 'C': 'Hemoglobin electrophoresis', 'D': 'Peripheral blood smear', 'E': 'Direct Coombs test'},",
+      "reference": "A: Iron studies",
+      "prediction": "Based on the given symptoms and laboratory results, the most appropriate initial step in management would be 'A': 'Iron studies'. The patient's symptoms of fatigue, low energy levels, pale conjunctivae, inflammation of the corners of the mouth, and brittle nails suggest anemia. The low mean corpuscular volume (MCV) further supports this diagnosis. Iron studies would help determine if the anemia is due to iron deficiency.",
+      "reference_option": "A",
+      "predicted_option": "A",
+      "is_correct": true
+    },
+    {
+      "index": 6,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 67-year-old man presents to the surgical clinic with swelling of his right leg, fever, and chills for 2 days. The maximum recorded temperature was 38.3\u00b0C (101.0\u00b0F) at home. His right leg is red and swollen from the dorsum of the foot to the thigh with an ill-defined edge. Venous stasis ulcers are present in both of his limbs, but those on the right have a yellow discharge. His vitals include the following: blood pressure is 120/78 mm Hg, heart rate is 94/min, temperature is 38.3\u00b0C (101.0\u00b0F), and respiratory rate is 16/min. On physical examination, there is tenderness and warmth compared with his normal leg. Dorsalis pedis pulses are present on both of the ankles. What is the most likely cause of the right shift of the hemoglobin dissociation curve for his condition?? \n{'A': 'Increase in pH', 'B': 'Decrease in 2,3-DPG', 'C': 'Increase in temperature', 'D': 'Decrease in temperature', 'E': 'Increase in CO production'},",
+      "reference": "C: Increase in temperature",
+      "prediction": "Based on the provided information, the most likely cause of the right shift of the hemoglobin dissociation curve for this patient's condition is 'C: Increase in temperature'. The fever and elevated body temperature may have caused an increase in the temperature of the blood, leading to a right shift of the hemoglobin dissociation curve and decreased release of oxygen from hemoglobin to the tissues, exacerbating the ischemic condition in the right leg.",
+      "reference_option": "C",
+      "predicted_option": "C",
+      "is_correct": true
+    },
+    {
+      "index": 7,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 59-year-old patient with COPD is admitted with difficulty breathing and increased sputum production. Approx. a week ago, he developed an upper respiratory tract infection. On admission, his blood pressure is 130/80 mm Hg, the heart rate 92/min, the respiratory rate 24/min, the temperature 37.6\u00b0C (99.7\u00b0F), and SaO2 on room air 87%. Chest radiograph shows consolidation in the lower lobe of the right lung. Arterial blood gases (ABG) are taken and antibiotics are started. A nasal cannula provides 2L of oxygen to the patient. When the ABG results arrive, the patient\u2019s SaO2 is 93%. The results are as follows:\npH 7.32\nPaO2 63 mm Hg\nPaCO2  57 mm Hg\nHCO3- 24 mEq/L\nWhat is the most appropriate next step in the management of this patient?? \n{'A': 'Increase oxygen to SaO2 > 95%', 'B': 'Re-take the ABG and observe the patient until the results are available', 'C': 'Start non-invasive positive pressure ventilation', 'D': 'Intubate and start invasive ventilation', 'E': 'Administer oral corticosteroids'},",
+      "reference": "C: Start non-invasive positive pressure ventilation",
+      "prediction": "Based on the given information, the most appropriate next step in the management of this patient would be 'A: Increase oxygen to SaO2 > 95%'. The patient's SaO2 on room air is 87%, and after receiving 2L of oxygen, it has only increased to 93%. This indicates that the patient requires more oxygen to maintain adequate oxygenation. Increasing the oxygen delivery will help improve the patient's SaO2 and prevent further respiratory distress. However, it is essential to closely monitor the patient's response to oxygen",
+      "reference_option": "C",
+      "predicted_option": "A",
+      "is_correct": false
+    },
+    {
+      "index": 8,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A man is brought into the emergency department by police. The patient was found somnolent in the park and did not respond to questioning. The patient's past medical history is unknown, and he is poorly kempt. The patient's personal belongings include prescription medications and illicit substances such as alprazolam, diazepam, marijuana, cocaine, alcohol, acetaminophen, and a baggie containing an unknown powder. His temperature is 97.0\u00b0F (36.1\u00b0C), blood pressure is 117/58 mmHg, pulse is 80/min, respirations are 9/min, and oxygen saturation is 91% on room air. Physical exam reveals pupils that do not respond to light bilaterally, and a somnolent patient who only withdraws his limbs to pain. Which of the following is the best next step in management?? \n{'A': 'Flumazenil', 'B': 'Intubation', 'C': 'N-acetylcysteine', 'D': 'Naloxone', 'E': 'Supportive therapy, thiamine, and dextrose'},",
+      "reference": "D: Naloxone",
+      "prediction": "Based on the information provided, the patient's decreased level of consciousness, unresponsiveness, and bradycardia suggest the possibility of opioid overdose or other central nervous system depressants such as benzodiazepines. However, the presence of illicit substances including cocaine and marijuana, as well as the unknown powder, could indicate poly-substance abuse.\n\nGiven the patient's decreased level of consciousness, respiratory depression, and bradycardia, the best next step in management would be 'B: Intubation",
+      "reference_option": "D",
+      "predicted_option": "B",
+      "is_correct": false
+    },
+    {
+      "index": 9,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 69-year-old man comes to the physician because of progressive difficulty swallowing and a 5-kg (11-lb) weight loss over the past 3 months. He first had trouble swallowing solid foods and then also developed difficulty swallowing liquids over the past week. Endoscopy shows a large mass 3 cm proximal to the esophagogastric junction. Biopsy of the mass shows significant distortion of glandular architecture. Which of the following is the strongest predisposing factor for this patient's condition?? \n{'A': 'Consumption of hot liquids', 'B': 'Chronic alcohol use', 'C': 'Visceral obesity', 'D': 'Chewing of betel nuts', 'E': 'Consumption of cured meats'},",
+      "reference": "C: Visceral obesity",
+      "prediction": "Based on the information provided in the question, the strongest predisposing factor for this patient's condition is 'C: Visceral obesity'. The question describes a 69-year-old man with a 5-kg (11-lb) weight loss and difficulty swallowing, as well as a large mass found on endoscopy proximal to the esophagogastric junction with significant distortion of glandular architecture on biopsy. These findings are consistent with a malignant condition, such as esophageal adenoc",
+      "reference_option": "C",
+      "predicted_option": "C",
+      "is_correct": true
+    },
+    {
+      "index": 10,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 36-year-old man is brought to the emergency department by his wife 20 minutes after having a seizure. Over the past 3 days, he has had a fever and worsening headaches. This morning, his wife noticed that he was irritable and demonstrated strange behavior; he put the back of his fork, the salt shaker, and the lid of the coffee can into his mouth. He has no history of serious illness and takes no medications. His temperature is 39\u00b0C (102.2\u00b0F), pulse is 88/min, and blood pressure is 118/76 mm Hg. Neurologic examination shows diffuse hyperreflexia and an extensor response to the plantar reflex on the right. A T2-weighted MRI of the brain shows edema and areas of hemorrhage in the left temporal lobe. Which of the following is most likely the primary mechanism of the development of edema in this patient?? \n{'A': 'Release of vascular endothelial growth factor', 'B': 'Cellular retention of sodium', 'C': 'Breakdown of endothelial tight junctions', 'D': 'Degranulation of eosinophils', 'E': 'Increased hydrostatic pressure'},",
+      "reference": "C: Breakdown of endothelial tight junctions",
+      "prediction": "Based on the provided information, the most likely primary mechanism of the development of edema in this patient is \"C: Breakdown of endothelial tight junctions.\"\n\nThe symptoms described, including fever, headaches, seizure, and neurologic examination findings of diffuse hyperreflexia and extensor plantar response, are consistent with a central nervous system (CNS) infection or inflammatory process. The MRI findings of edema and hemorrhage in the left temporal lobe are also consistent with this diagnosis.\n\nBreakdown of end",
+      "reference_option": "C",
+      "predicted_option": "C",
+      "is_correct": true
+    },
+    {
+      "index": 11,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A researcher is investigating the blood supply of the adrenal gland. While performing an autopsy on a patient who died from unrelated causes, he identifies a vessel that supplies oxygenated blood to the inferior aspect of the right adrenal gland. Which of the following vessels most likely gave rise to the vessel in question?? \n{'A': 'Renal artery', 'B': 'Abdominal aorta', 'C': 'Inferior phrenic artery', 'D': 'Superior mesenteric artery', 'E': 'Common iliac artery'},",
+      "reference": "A: Renal artery",
+      "prediction": "Based on the information provided, the most likely answer is 'B': 'Abdominal aorta'. The adrenal glands are supplied by the inferior phrenic arteries (superior aspect) and the aortic branches (inferior aspect). The inferior aspect of the right adrenal gland receives blood supply from the right renal artery, which is a branch of the abdominal aorta. Therefore, it is reasonable to assume that the identified vessel supplying the inferior aspect of the right adrenal gland originated from the ab",
+      "reference_option": "A",
+      "predicted_option": "B",
+      "is_correct": false
+    },
+    {
+      "index": 12,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 23-year-old college student presents with his parents for a follow-up appointment. He was recently diagnosed with schizophrenia and was started on risperidone approx. 2 months ago. He reports a significant improvement since the start of treatment. His parents report that their son\u2019s symptoms of delusions, hallucinations, and paranoid behavior have been ameliorated. On physical examination, the patient seems uncomfortable. He frequently fidgets and repeatedly crosses and uncrosses his legs. When asked if something is troubling him, he gets up and starts pacing. He says, \u201cIt\u2019s always like this. I cannot sit still. It is frustrating.\u201d What is the most likely diagnosis?? \n{'A': 'Ataxia', 'B': 'Akathisia', 'C': 'Generalized anxiety disorder', 'D': 'Restless legs syndrome', 'E': 'Tardive dyskinesia'},",
+      "reference": "B: Akathisia",
+      "prediction": "Based on the patient's symptoms described, the most likely diagnosis is 'B': Akathisia. Akathisia is a side effect of antipsychotic medications, including risperidone, which can cause restlessness, inner agitation, and an inability to sit still. This is different from Ataxia (loss of coordination), Generalized anxiety disorder (excessive worry and fear), and Restless legs syndrome (an irresistible urge to move the legs). Tardive dyskinesia (TD) is another extrapyramidal side",
+      "reference_option": "B",
+      "predicted_option": "B",
+      "is_correct": true
+    },
+    {
+      "index": 13,
+      "question": "Please answer with one of the option in the bracket\n\nQ:Laboratory studies, including serum vitamin B12 (cyanocobalamin), thyroxine (T4), and thyroid-stimulating hormone concentrations, are within normal limits. A lumbar puncture is performed. Cerebrospinal fluid (CSF) analysis is most likely to show which of the following?? \n{'A': 'Antiganglioside GM1 antibodies', 'B': 'Increased \u03b1-synuclein protein concentration', 'C': 'Increased 14-3-3 protein concentration', 'D': 'Oligoclonal bands', 'E': 'Anti-glutamic acid decarboxylase antibodies'},",
+      "reference": "C: Increased 14-3-3 protein concentration",
+      "prediction": "Based on the information provided, it is not possible to determine with certainty which finding would be most likely in the CSF analysis based on the given laboratory results. The options listed (Antiganglioside GM1 antibodies, Increased \u03b1-synuclein protein concentration, Increased 14-3-3 protein concentration, Oligoclonal bands, Anti-glutamic acid decarboxylase antibodies) are associated with various neurological conditions. The presence or absence of these findings in CSF analysis depends on the underlying condition",
+      "reference_option": "C",
+      "predicted_option": null,
+      "is_correct": false
+    },
+    {
+      "index": 14,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A scientist is designing experiments to better appreciate how the lung expands. He acquires two sets of cat lungs and fills one set with saline. He plots changes in the lungs' volume with respect to pressure as shown in Image A. The pressure-volume loop of the liquid-ventilated lung is different from the gas-ventilated lung because of what property?? \n{'A': 'Reduced airway resistance', 'B': 'Increased residual volume', 'C': 'More pronounced hysteresis', 'D': 'Increased compliance', 'E': 'Increased inspiratory pressure'},",
+      "reference": "D: Increased compliance",
+      "prediction": "C: More pronounced hysteresis\n\nExplanation:\nThe pressure-volume loops in the given image represent the relationship between the pressure and volume changes in the lungs during inflation and deflation. The loop for the liquid-ventilated lung (saline-filled) shows a more pronounced hysteresis compared to the gas-ventilated lung. Hysteresis refers to the phenomenon where the relationship between pressure and volume is not the same during inflation and deflation. This difference is due to the viscoelastic properties of the lung tissue and the presence of",
+      "reference_option": "D",
+      "predicted_option": "C",
+      "is_correct": false
+    },
+    {
+      "index": 15,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 34-year-old pregnant woman with unknown medical history is admitted to the hospital at her 36th week of gestation with painful contractions. She received no proper prenatal care during the current pregnancy. On presentation, her vital signs are as follows: blood pressure is 110/60 mm Hg, heart rate is 102/min, respiratory rate is 23/min, and temperature is 37.0\u2103 (98.6\u2109). Fetal heart rate is 179/min. Pelvic examination shows a closed non-effaced cervix. During the examination, the patient experiences a strong contraction accompanied by a high-intensity pain after which contractions disappear. The fetal heart rate becomes 85/min and continues to decrease. The fetal head is now floating. Which of the following factors would most likely be present in the patient\u2019s history?? \n{'A': 'Postabortion metroendometritis', 'B': 'Intrauterine synechiae', 'C': 'Adenomyosis', 'D': 'Fundal cesarean delivery', 'E': 'Multiple vaginal births'},",
+      "reference": "D: Fundal cesarean delivery",
+      "prediction": "Based on the given clinical scenario, it is most likely that the patient has experienced a placental abruption (not listed in the options). The symptoms described, such as painful contractions, decreased fetal heart rate, and fetal head floating, are consistent with this condition. Placental abruption is a serious complication characterized by the premature separation of the placenta from the uterine wall, leading to fetal distress and potential maternal hemorrhage. This condition can occur spontaneously or be precipitated by trauma, including labor contractions.\n\nHowever",
+      "reference_option": "D",
+      "predicted_option": null,
+      "is_correct": false
+    },
+    {
+      "index": 16,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 25-year-old man is brought to the emergency department by his girlfriend for a nosebleed. Pinching the nose for the past hour has not stopped the bleeding. For the past several months, he has had recurring nosebleeds that resolved with pressure. He has no history of hypertension or trauma. He has asthma that is well controlled with an albuterol inhaler. He has intermittent tension headaches for which he takes aspirin. His temperature is 37.9\u00b0C (100.2\u00b0F), pulse is 114/min, and blood pressure is 160/102 mm Hg. Physical examination shows active bleeding from both nostrils. Pupil size is 6 mm bilaterally in bright light. The lungs are clear to auscultation. The hemoglobin concentration is 13.5 g/dL, prothrombin time is 12 seconds, partial thromboplastin time is 35 seconds, and platelet count is 345,000/mm3. Which of the following is the most likely explanation for this patient's symptoms?? \n{'A': 'Hypertension', 'B': 'Hereditary hemorrhagic telangiectasia', 'C': 'Adverse effect of medication', 'D': 'Cocaine use', 'E': 'Nasopharyngeal angiofibroma\\n\"'},",
+      "reference": "D: Cocaine use",
+      "prediction": "Based on the provided information, the most likely explanation for this patient's symptoms is 'A: Hypertension'. The patient's elevated blood pressure, along with the recurring nosebleeds and tachycardia, suggest that hypertension may be the underlying cause. The other options, such as hereditary hemorrhagic telangiectasia, adverse effect of medication, cocaine use, and nasopharyngeal angiofibroma, do not fit as well with the given information. However, it is important to note",
+      "reference_option": "D",
+      "predicted_option": "A",
+      "is_correct": false
+    },
+    {
+      "index": 17,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 10-year-old boy is brought in to the emergency room by his parents after he complained of being very weak during a soccer match the same day. The parents noticed that yesterday, the patient seemed somewhat clumsy during soccer practice and was tripping over himself. Today, the patient fell early in his game and complained that he could not get back up. The patient is up-to-date on his vaccinations and has no previous history of illness. The parents do report that the patient had abdominal pain and bloody diarrhea the previous week, but the illness resolved without antibiotics or medical attention. The patient\u2019s temperature is 100.9\u00b0F (38.3\u00b0C), blood pressure is 110/68 mmHg, pulse is 84/min, and respirations are 14/min. On exam, the patient complains of tingling sensations that seem reduced in his feet. He has no changes in vibration or proprioception. Achilles and patellar reflexes are 1+ bilaterally. On strength testing, foot dorsiflexion and plantar flexion are 3/5 and knee extension and knee flexion are 4-/5. Hip flexion, hip extension, and upper extremity strength are intact. Based on this clinical history and physical exam, what pathogenic agent could have been responsible for the patient\u2019s illness?? \n{'A': 'Gram-positive bacillus', 'B': 'Gram-negative, oxidase-positive bacillus', 'C': 'Gram-negative, oxidase-positive, comma-shaped bacteria', 'D': 'Gram-negative, oxidase-negative, bacillus with hydrogen sulfide gas production', 'E': 'Gram-negative, oxidase-negative, bacillus without hydrogen sulfide gas production'},",
+      "reference": "C: Gram-negative, oxidase-positive, comma-shaped bacteria",
+      "prediction": "Based on the provided clinical history and physical exam, it is difficult to definitively identify the specific pathogenic agent responsible for the patient's illness without further diagnostic testing. However, based on the symptoms described, such as abdominal pain and bloody diarrhea, and the neurological findings of weakness, tingling sensations, and reduced reflexes in the lower extremities, it is possible that the patient may have been infected with a neurotropic pathogen.\n\nAmong the options provided, the most likely candidate is a Gram-negative, oxid",
+      "reference_option": "C",
+      "predicted_option": null,
+      "is_correct": false
+    },
+    {
+      "index": 18,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 43-year-old woman presents to her primary care physician for a general wellness appointment. The patient states that sometimes she has headaches and is ashamed of her body habitus. Otherwise, the patient has no complaints. The patient's 90-year-old mother recently died of breast cancer. The patient smokes 1 pack of cigarettes per day. She drinks 2-3 glasses of red wine per day with dinner. She has been considering having a child as she has just been promoted to a position that gives her more time off and a greater income. The patient's current medications include lisinopril, metformin, and a progesterone intrauterine device (IUD). On physical exam, you note a normal S1 and S2 heart sound. Pulmonary exam is clear to auscultation bilaterally. The patient's abdominal, musculoskeletal, and neurological exams are within normal limits. The patient is concerned about her risk for breast cancer and asks what she can do to reduce her chance of getting this disease. Which of the following is the best recommendation for this patient?? \n{'A': 'Switch to oral contraceptive pills for contraception', 'B': 'Begin breastfeeding', 'C': 'Test for BRCA1 and 2', 'D': 'Recommend monthly self breast exams', 'E': 'Exercise and reduce alcohol intake'},",
+      "reference": "E: Exercise and reduce alcohol intake",
+      "prediction": "Based on the patient's medical history and physical exam, the best recommendation to reduce her risk of breast cancer would be option E: Exercise and reduce alcohol intake. The patient is a smoker and has a family history of breast cancer, which are both risk factors for the disease. However, it is important to note that the patient also has a progesterone intrauterine device (IUD) for contraception, which has been shown to have a protective effect against endometrial cancer but not breast cancer. Additionally, the patient's age, menopaus",
+      "reference_option": "E",
+      "predicted_option": "E",
+      "is_correct": true
+    },
+    {
+      "index": 19,
+      "question": "Please answer with one of the option in the bracket\n\nQ:An otherwise healthy 56-year-old woman comes to the physician because of a 3-year history of intermittent upper abdominal pain. She has had no nausea, vomiting, or change in weight. Physical examination shows no abnormalities. Laboratory studies are within normal limits. Abdominal ultrasonography shows a hyperechogenic rim-like calcification of the gallbladder wall. The finding in this patient's ultrasonography increases the risk of which of the following conditions?? \n{'A': 'Hepatocellular carcinoma', 'B': 'Gallbladder empyema', 'C': 'Pyogenic liver abscess', 'D': 'Gallbladder carcinoma', 'E': 'Acute pancreatitis'},",
+      "reference": "D: Gallbladder carcinoma",
+      "prediction": "Based on the information provided, the finding of a hyperechogenic rim-like calcification of the gallbladder wall on ultrasonography increases the risk of 'D': Gallbladder carcinoma. This finding is a common sonographic feature of gallbladder carcinoma and should be further evaluated with additional imaging studies and possibly biopsy. Hepatocellular carcinoma, pyogenic liver abscess, and acute pancreatitis are less likely based on the given findings. Gallbladder empyema",
+      "reference_option": "D",
+      "predicted_option": "D",
+      "is_correct": true
+    }
+  ],
+  "continued_adapter_results": [
+    {
+      "index": 0,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 45-year-old-man presents to the physician with complaints of intermittent episodes of severe headaches and palpitations. During these episodes, he notices that he sweats profusely and becomes pale in complexion. He describes the episodes as coming and going within the past 2 months. His temperature is 99.3\u00b0F (37.4\u00b0C), blood pressure is 165/118 mmHg, pulse is 126/min, respirations are 18/min, and oxygen saturation is 90% on room air. Which of the following would be the first medication given to treat this patient\u2019s most likely diagnosis?? \n{'A': 'Phenoxybenzamine', 'B': 'Phentolamine', 'C': 'Pilocarpine', 'D': 'Prazosin', 'E': 'Propanolol'},",
+      "reference": "A: Phenoxybenzamine",
+      "prediction": "D: Prazosin",
+      "reference_option": "A",
+      "predicted_option": "D",
+      "is_correct": false
+    },
+    {
+      "index": 1,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 40-year-old man comes to the physician for the evaluation of episodic headaches for 5 months. The headaches involve both temples and are 4/10 in intensity. The patient has been taking acetaminophen, but the headaches did not subside. He has also had visual disturbances, including double vision. He has no nausea, temperature intolerance, or weight changes. The patient does not smoke. He drinks 2\u20133 beers on weekends. He appears pale. His temperature is 37\u00b0C (98.6\u00b0F), pulse is 75/min, and blood pressure 125/80 mm Hg. Ophthalmologic examination shows impaired peripheral vision bilaterally. An MRI scan of the head with contrast shows a 16 \u00d7 11 \u00d7 9 mm intrasellar mass. Further evaluation is most likely to show which of the following findings?? \n{'A': 'Galactorrhea', 'B': 'Coarse facial features', 'C': 'Diffuse goiter', 'D': 'Erectile dysfunction', 'E': 'Abdominal striae'},",
+      "reference": "D: Erectile dysfunction",
+      "prediction": "D: Erectile dysfunction",
+      "reference_option": "D",
+      "predicted_option": "D",
+      "is_correct": true
+    },
+    {
+      "index": 2,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 40-year-old woman comes to the physician because of a 2-week history of anal pain that occurs during defecation and lasts for several hours. She reports that she often strains during defecation and sees bright red blood on toilet paper after wiping. She typically has 3 bowel movements per week. Physical examination shows a longitudinal, perianal tear. This patient's symptoms are most likely caused by tissue injury in which of the following locations?? \n{'A': 'Posterior midline of the anal canal, distal to the pectinate line', 'B': 'Anterior midline of the anal canal, proximal to the pectinate line', 'C': 'Anterior midline of the anal canal, distal to the pectinate line', 'D': 'Posterior midline of the anal canal, proximal to the pectinate line', 'E': 'Lateral aspect of the anal canal, distal to the pectinate line'},",
+      "reference": "A: Posterior midline of the anal canal, distal to the pectinate line",
+      "prediction": "C: Anterior midline of the anal canal, distal to the pectinate line",
+      "reference_option": "A",
+      "predicted_option": "C",
+      "is_correct": false
+    },
+    {
+      "index": 3,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 73-year-old woman is brought to the physician by her son because of a 2-month history of diarrhea and recurrent upper respiratory tract infections. Her son says that she frequently trips over the nightstand when she gets up to go to the bathroom at night. She is 173 cm (5 ft 8 in) tall and weighs 54 kg (120 lb); BMI is 18 kg/m2. Physical examination shows dry skin, multiple bruises on the shins, and triangular keratin plaques on the temporal half of the conjunctiva. A deficiency of which of the following is the most likely underlying cause of these findings?? \n{'A': 'Retinol', 'B': 'Zinc', 'C': 'Pantothenic acid', 'D': 'Riboflavin', 'E': 'Niacin'},",
+      "reference": "A: Retinol",
+      "prediction": "E: Niacin",
+      "reference_option": "A",
+      "predicted_option": "E",
+      "is_correct": false
+    },
+    {
+      "index": 4,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 35-year-old woman presents to a physician\u2019s office for a follow-up visit. She recently underwent a complete physical examination with routine laboratory tests. She also had a Pap smear and testing for sexually transmitted diseases. Since her divorce 2 years ago, she had sexual encounters with random men at bars or social events and frequently did not use any form of contraception during sexual intercourse. She was shown to be positive for the human immunodeficiency virus (HIV). Combination anti-retroviral treatment is initiated including zidovudine, didanosine, and efavirenz. One week later, she is rushed to the hospital where she is diagnosed with acute pancreatitis. Which of the following precautions will be required after pancreatitis resolves with treatment?? \n{'A': 'Frequent monitoring of CD4+ cell count', 'B': 'Add ritonavir to the HIV treatment regimen', 'C': 'Replace efavirenz with nevirapine', 'D': 'Check hemoglobin levels', 'E': 'Replace didanosine with lamivudine'},",
+      "reference": "E: Replace didanosine with lamivudine",
+      "prediction": "A: Frequent monitoring of CD4+ cell count",
+      "reference_option": "E",
+      "predicted_option": "A",
+      "is_correct": false
+    },
+    {
+      "index": 5,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 20-year-old woman comes to the physician for the evaluation of fatigue and low energy levels for 2 months. She has not had fever or weight changes. She has no history of serious illness except for an episode of infectious mononucleosis 4 weeks ago. Menses occur at regular 28-day intervals and last 5 days with moderate flow. Her last menstrual period was 3 weeks ago. Her mother has Hashimoto's thyroiditis. Vital signs are within normal limits. Examination shows pale conjunctivae, inflammation of the corners of the mouth, and brittle nails. The remainder of the examination shows no abnormalities. Laboratory studies show:\nHemoglobin 10.3 g/dL\nMean corpuscular volume 74 \u03bcm3\nPlatelet count 280,000/mm3\nLeukocyte count 6,000/mm3\nWhich of the following is the most appropriate initial step in management?\"? \n{'A': 'Iron studies', 'B': 'Vitamin B12 levels', 'C': 'Hemoglobin electrophoresis', 'D': 'Peripheral blood smear', 'E': 'Direct Coombs test'},",
+      "reference": "A: Iron studies",
+      "prediction": "B: Vitamin B12 levels",
+      "reference_option": "A",
+      "predicted_option": "B",
+      "is_correct": false
+    },
+    {
+      "index": 6,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 67-year-old man presents to the surgical clinic with swelling of his right leg, fever, and chills for 2 days. The maximum recorded temperature was 38.3\u00b0C (101.0\u00b0F) at home. His right leg is red and swollen from the dorsum of the foot to the thigh with an ill-defined edge. Venous stasis ulcers are present in both of his limbs, but those on the right have a yellow discharge. His vitals include the following: blood pressure is 120/78 mm Hg, heart rate is 94/min, temperature is 38.3\u00b0C (101.0\u00b0F), and respiratory rate is 16/min. On physical examination, there is tenderness and warmth compared with his normal leg. Dorsalis pedis pulses are present on both of the ankles. What is the most likely cause of the right shift of the hemoglobin dissociation curve for his condition?? \n{'A': 'Increase in pH', 'B': 'Decrease in 2,3-DPG', 'C': 'Increase in temperature', 'D': 'Decrease in temperature', 'E': 'Increase in CO production'},",
+      "reference": "C: Increase in temperature",
+      "prediction": "B: Decrease in 2,3-DPG",
+      "reference_option": "C",
+      "predicted_option": "B",
+      "is_correct": false
+    },
+    {
+      "index": 7,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 59-year-old patient with COPD is admitted with difficulty breathing and increased sputum production. Approx. a week ago, he developed an upper respiratory tract infection. On admission, his blood pressure is 130/80 mm Hg, the heart rate 92/min, the respiratory rate 24/min, the temperature 37.6\u00b0C (99.7\u00b0F), and SaO2 on room air 87%. Chest radiograph shows consolidation in the lower lobe of the right lung. Arterial blood gases (ABG) are taken and antibiotics are started. A nasal cannula provides 2L of oxygen to the patient. When the ABG results arrive, the patient\u2019s SaO2 is 93%. The results are as follows:\npH 7.32\nPaO2 63 mm Hg\nPaCO2  57 mm Hg\nHCO3- 24 mEq/L\nWhat is the most appropriate next step in the management of this patient?? \n{'A': 'Increase oxygen to SaO2 > 95%', 'B': 'Re-take the ABG and observe the patient until the results are available', 'C': 'Start non-invasive positive pressure ventilation', 'D': 'Intubate and start invasive ventilation', 'E': 'Administer oral corticosteroids'},",
+      "reference": "C: Start non-invasive positive pressure ventilation",
+      "prediction": "C: Start non-invasive positive pressure ventilation",
+      "reference_option": "C",
+      "predicted_option": "C",
+      "is_correct": true
+    },
+    {
+      "index": 8,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A man is brought into the emergency department by police. The patient was found somnolent in the park and did not respond to questioning. The patient's past medical history is unknown, and he is poorly kempt. The patient's personal belongings include prescription medications and illicit substances such as alprazolam, diazepam, marijuana, cocaine, alcohol, acetaminophen, and a baggie containing an unknown powder. His temperature is 97.0\u00b0F (36.1\u00b0C), blood pressure is 117/58 mmHg, pulse is 80/min, respirations are 9/min, and oxygen saturation is 91% on room air. Physical exam reveals pupils that do not respond to light bilaterally, and a somnolent patient who only withdraws his limbs to pain. Which of the following is the best next step in management?? \n{'A': 'Flumazenil', 'B': 'Intubation', 'C': 'N-acetylcysteine', 'D': 'Naloxone', 'E': 'Supportive therapy, thiamine, and dextrose'},",
+      "reference": "D: Naloxone",
+      "prediction": "A: Flumazenil",
+      "reference_option": "D",
+      "predicted_option": "A",
+      "is_correct": false
+    },
+    {
+      "index": 9,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 69-year-old man comes to the physician because of progressive difficulty swallowing and a 5-kg (11-lb) weight loss over the past 3 months. He first had trouble swallowing solid foods and then also developed difficulty swallowing liquids over the past week. Endoscopy shows a large mass 3 cm proximal to the esophagogastric junction. Biopsy of the mass shows significant distortion of glandular architecture. Which of the following is the strongest predisposing factor for this patient's condition?? \n{'A': 'Consumption of hot liquids', 'B': 'Chronic alcohol use', 'C': 'Visceral obesity', 'D': 'Chewing of betel nuts', 'E': 'Consumption of cured meats'},",
+      "reference": "C: Visceral obesity",
+      "prediction": "C: Visceral obesity",
+      "reference_option": "C",
+      "predicted_option": "C",
+      "is_correct": true
+    },
+    {
+      "index": 10,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 36-year-old man is brought to the emergency department by his wife 20 minutes after having a seizure. Over the past 3 days, he has had a fever and worsening headaches. This morning, his wife noticed that he was irritable and demonstrated strange behavior; he put the back of his fork, the salt shaker, and the lid of the coffee can into his mouth. He has no history of serious illness and takes no medications. His temperature is 39\u00b0C (102.2\u00b0F), pulse is 88/min, and blood pressure is 118/76 mm Hg. Neurologic examination shows diffuse hyperreflexia and an extensor response to the plantar reflex on the right. A T2-weighted MRI of the brain shows edema and areas of hemorrhage in the left temporal lobe. Which of the following is most likely the primary mechanism of the development of edema in this patient?? \n{'A': 'Release of vascular endothelial growth factor', 'B': 'Cellular retention of sodium', 'C': 'Breakdown of endothelial tight junctions', 'D': 'Degranulation of eosinophils', 'E': 'Increased hydrostatic pressure'},",
+      "reference": "C: Breakdown of endothelial tight junctions",
+      "prediction": "C: Breakdown of endothelial tight junctions",
+      "reference_option": "C",
+      "predicted_option": "C",
+      "is_correct": true
+    },
+    {
+      "index": 11,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A researcher is investigating the blood supply of the adrenal gland. While performing an autopsy on a patient who died from unrelated causes, he identifies a vessel that supplies oxygenated blood to the inferior aspect of the right adrenal gland. Which of the following vessels most likely gave rise to the vessel in question?? \n{'A': 'Renal artery', 'B': 'Abdominal aorta', 'C': 'Inferior phrenic artery', 'D': 'Superior mesenteric artery', 'E': 'Common iliac artery'},",
+      "reference": "A: Renal artery",
+      "prediction": "B: Abdominal aorta",
+      "reference_option": "A",
+      "predicted_option": "B",
+      "is_correct": false
+    },
+    {
+      "index": 12,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 23-year-old college student presents with his parents for a follow-up appointment. He was recently diagnosed with schizophrenia and was started on risperidone approx. 2 months ago. He reports a significant improvement since the start of treatment. His parents report that their son\u2019s symptoms of delusions, hallucinations, and paranoid behavior have been ameliorated. On physical examination, the patient seems uncomfortable. He frequently fidgets and repeatedly crosses and uncrosses his legs. When asked if something is troubling him, he gets up and starts pacing. He says, \u201cIt\u2019s always like this. I cannot sit still. It is frustrating.\u201d What is the most likely diagnosis?? \n{'A': 'Ataxia', 'B': 'Akathisia', 'C': 'Generalized anxiety disorder', 'D': 'Restless legs syndrome', 'E': 'Tardive dyskinesia'},",
+      "reference": "B: Akathisia",
+      "prediction": "B: Akathisia",
+      "reference_option": "B",
+      "predicted_option": "B",
+      "is_correct": true
+    },
+    {
+      "index": 13,
+      "question": "Please answer with one of the option in the bracket\n\nQ:Laboratory studies, including serum vitamin B12 (cyanocobalamin), thyroxine (T4), and thyroid-stimulating hormone concentrations, are within normal limits. A lumbar puncture is performed. Cerebrospinal fluid (CSF) analysis is most likely to show which of the following?? \n{'A': 'Antiganglioside GM1 antibodies', 'B': 'Increased \u03b1-synuclein protein concentration', 'C': 'Increased 14-3-3 protein concentration', 'D': 'Oligoclonal bands', 'E': 'Anti-glutamic acid decarboxylase antibodies'},",
+      "reference": "C: Increased 14-3-3 protein concentration",
+      "prediction": "D: Oligoclonal bands",
+      "reference_option": "C",
+      "predicted_option": "D",
+      "is_correct": false
+    },
+    {
+      "index": 14,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A scientist is designing experiments to better appreciate how the lung expands. He acquires two sets of cat lungs and fills one set with saline. He plots changes in the lungs' volume with respect to pressure as shown in Image A. The pressure-volume loop of the liquid-ventilated lung is different from the gas-ventilated lung because of what property?? \n{'A': 'Reduced airway resistance', 'B': 'Increased residual volume', 'C': 'More pronounced hysteresis', 'D': 'Increased compliance', 'E': 'Increased inspiratory pressure'},",
+      "reference": "D: Increased compliance",
+      "prediction": "C: More pronounced hysteresis",
+      "reference_option": "D",
+      "predicted_option": "C",
+      "is_correct": false
+    },
+    {
+      "index": 15,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 34-year-old pregnant woman with unknown medical history is admitted to the hospital at her 36th week of gestation with painful contractions. She received no proper prenatal care during the current pregnancy. On presentation, her vital signs are as follows: blood pressure is 110/60 mm Hg, heart rate is 102/min, respiratory rate is 23/min, and temperature is 37.0\u2103 (98.6\u2109). Fetal heart rate is 179/min. Pelvic examination shows a closed non-effaced cervix. During the examination, the patient experiences a strong contraction accompanied by a high-intensity pain after which contractions disappear. The fetal heart rate becomes 85/min and continues to decrease. The fetal head is now floating. Which of the following factors would most likely be present in the patient\u2019s history?? \n{'A': 'Postabortion metroendometritis', 'B': 'Intrauterine synechiae', 'C': 'Adenomyosis', 'D': 'Fundal cesarean delivery', 'E': 'Multiple vaginal births'},",
+      "reference": "D: Fundal cesarean delivery",
+      "prediction": "B: Intrauterine synechiae",
+      "reference_option": "D",
+      "predicted_option": "B",
+      "is_correct": false
+    },
+    {
+      "index": 16,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 25-year-old man is brought to the emergency department by his girlfriend for a nosebleed. Pinching the nose for the past hour has not stopped the bleeding. For the past several months, he has had recurring nosebleeds that resolved with pressure. He has no history of hypertension or trauma. He has asthma that is well controlled with an albuterol inhaler. He has intermittent tension headaches for which he takes aspirin. His temperature is 37.9\u00b0C (100.2\u00b0F), pulse is 114/min, and blood pressure is 160/102 mm Hg. Physical examination shows active bleeding from both nostrils. Pupil size is 6 mm bilaterally in bright light. The lungs are clear to auscultation. The hemoglobin concentration is 13.5 g/dL, prothrombin time is 12 seconds, partial thromboplastin time is 35 seconds, and platelet count is 345,000/mm3. Which of the following is the most likely explanation for this patient's symptoms?? \n{'A': 'Hypertension', 'B': 'Hereditary hemorrhagic telangiectasia', 'C': 'Adverse effect of medication', 'D': 'Cocaine use', 'E': 'Nasopharyngeal angiofibroma\\n\"'},",
+      "reference": "D: Cocaine use",
+      "prediction": "B: Hereditary hemorrhagic telangiectasia",
+      "reference_option": "D",
+      "predicted_option": "B",
+      "is_correct": false
+    },
+    {
+      "index": 17,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 10-year-old boy is brought in to the emergency room by his parents after he complained of being very weak during a soccer match the same day. The parents noticed that yesterday, the patient seemed somewhat clumsy during soccer practice and was tripping over himself. Today, the patient fell early in his game and complained that he could not get back up. The patient is up-to-date on his vaccinations and has no previous history of illness. The parents do report that the patient had abdominal pain and bloody diarrhea the previous week, but the illness resolved without antibiotics or medical attention. The patient\u2019s temperature is 100.9\u00b0F (38.3\u00b0C), blood pressure is 110/68 mmHg, pulse is 84/min, and respirations are 14/min. On exam, the patient complains of tingling sensations that seem reduced in his feet. He has no changes in vibration or proprioception. Achilles and patellar reflexes are 1+ bilaterally. On strength testing, foot dorsiflexion and plantar flexion are 3/5 and knee extension and knee flexion are 4-/5. Hip flexion, hip extension, and upper extremity strength are intact. Based on this clinical history and physical exam, what pathogenic agent could have been responsible for the patient\u2019s illness?? \n{'A': 'Gram-positive bacillus', 'B': 'Gram-negative, oxidase-positive bacillus', 'C': 'Gram-negative, oxidase-positive, comma-shaped bacteria', 'D': 'Gram-negative, oxidase-negative, bacillus with hydrogen sulfide gas production', 'E': 'Gram-negative, oxidase-negative, bacillus without hydrogen sulfide gas production'},",
+      "reference": "C: Gram-negative, oxidase-positive, comma-shaped bacteria",
+      "prediction": "E: Gram-negative, oxidase-negative, bacillus without hydrogen sulfide gas production",
+      "reference_option": "C",
+      "predicted_option": "E",
+      "is_correct": false
+    },
+    {
+      "index": 18,
+      "question": "Please answer with one of the option in the bracket\n\nQ:A 43-year-old woman presents to her primary care physician for a general wellness appointment. The patient states that sometimes she has headaches and is ashamed of her body habitus. Otherwise, the patient has no complaints. The patient's 90-year-old mother recently died of breast cancer. The patient smokes 1 pack of cigarettes per day. She drinks 2-3 glasses of red wine per day with dinner. She has been considering having a child as she has just been promoted to a position that gives her more time off and a greater income. The patient's current medications include lisinopril, metformin, and a progesterone intrauterine device (IUD). On physical exam, you note a normal S1 and S2 heart sound. Pulmonary exam is clear to auscultation bilaterally. The patient's abdominal, musculoskeletal, and neurological exams are within normal limits. The patient is concerned about her risk for breast cancer and asks what she can do to reduce her chance of getting this disease. Which of the following is the best recommendation for this patient?? \n{'A': 'Switch to oral contraceptive pills for contraception', 'B': 'Begin breastfeeding', 'C': 'Test for BRCA1 and 2', 'D': 'Recommend monthly self breast exams', 'E': 'Exercise and reduce alcohol intake'},",
+      "reference": "E: Exercise and reduce alcohol intake",
+      "prediction": "E: Exercise and reduce alcohol intake",
+      "reference_option": "E",
+      "predicted_option": "E",
+      "is_correct": true
+    },
+    {
+      "index": 19,
+      "question": "Please answer with one of the option in the bracket\n\nQ:An otherwise healthy 56-year-old woman comes to the physician because of a 3-year history of intermittent upper abdominal pain. She has had no nausea, vomiting, or change in weight. Physical examination shows no abnormalities. Laboratory studies are within normal limits. Abdominal ultrasonography shows a hyperechogenic rim-like calcification of the gallbladder wall. The finding in this patient's ultrasonography increases the risk of which of the following conditions?? \n{'A': 'Hepatocellular carcinoma', 'B': 'Gallbladder empyema', 'C': 'Pyogenic liver abscess', 'D': 'Gallbladder carcinoma', 'E': 'Acute pancreatitis'},",
+      "reference": "D: Gallbladder carcinoma",
+      "prediction": "D: Gallbladder carcinoma",
+      "reference_option": "D",
+      "predicted_option": "D",
+      "is_correct": true
+    }
+  ]
+}

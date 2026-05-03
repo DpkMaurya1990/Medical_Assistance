@@ -1,0 +1,8 @@
+{
+  "base_accuracy": 0.35,
+  "continued_adapter_accuracy": 0.35,
+  "num_eval_questions": 20,
+  "base_correct": 7,
+  "continued_adapter_correct": 7,
+  "notes": "The continued QLoRA adapter was evaluated against the clean base model on the fixed 20-question medical multiple-choice evaluation set. The continued adapter matched the base model on exact-match option accuracy. Further improvement may require more training data coverage, reasoning-rich labels, prompt-format changes, or a larger evaluation set."
+}
